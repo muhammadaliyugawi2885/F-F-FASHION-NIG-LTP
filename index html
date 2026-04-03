@@ -1,0 +1,43 @@
+<! DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+      <title>SDA NANA AISHA</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <!-- Link CSS-->
+     <link rel="stylesheet" href="style.CSS">
+</head>
+<body>
+
+     <header>
+          <h1>SDA NANA AISHA<h1>
+          <p>marketplace na zamani</p>
+      </header>
+
+      <main class="container">
+
+            <div class="card">
+                <h2>Barka da zuwa</h2>
+                <p>wannan App din kasuwanci ne na siye da siyarwa.</p>
+           </div>
+
+           <div class="card">
+               <h3>categories</h3>
+               <U1>
+                    <1i>Gidaje & Filaye</1i>
+                    <1i>kayan gini</1i>
+                    <1i>Furniture</1i>
+                    <1i>motoci</1i>
+                    <1i>kayan sawa</1i>
+                </u1>
+             </div>
+
+             <button id="startBtn">fara Amfani</button>
+
+        </main>
+
+        <!-- Link JS -->
+        <script src="script.js"></script>
+</body>
+</html>
